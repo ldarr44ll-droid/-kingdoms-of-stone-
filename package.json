@@ -1,0 +1,14 @@
+{
+  "description": "Juego de estrategia medieval multijugador: un solo mapa, fortalezas, tropas, misiones y guerras entre jugadores.",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "main": "server.js",
+  "name": "kingdoms-of-stone",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "version": "1.0.0"
+}

@@ -1,0 +1,13 @@
+# Despliegue en Render (https://render.com) como Web Service Node.
+# En el plan gratuito el disco es efímero: el mundo se reinicia al redesplegar.
+# Para conservar jugadores, usa un plan con disco persistente y monta /data.
+services:
+  - type: web
+    name: kingdoms-of-stone
+    runtime: node
+    plan: free
+    buildCommand: "echo 'Sin dependencias que instalar'"
+    startCommand: "node server.js"
+    envVars:
+      - key: DATA_FILE
+        value: ./data.json
